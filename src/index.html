@@ -3,15 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Домашнє завдання №11 | JavaScript</title>
+    <title>Домашнє завдання №11</title>
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <main class="starter">
-      <p>JavaScript · Vite</p>
-      <h1>Домашнє завдання №11</h1>
-      <a href="https://github.com/Bohdan8888/goit-js-hw-11">Код на GitHub ↗</a>
-    </main>
+    <form class="form">
+      <label>
+        <input
+          type="text"
+          name="search-text"
+          placeholder="Search images..."
+          required
+        />
+      </label>
+      <button type="submit">Search</button>
+    </form>
+    <span class="loader"></span>
+    <ul class="gallery"></ul>
+
     <script type="module" src="./main.js"></script>
   </body>
 </html>
